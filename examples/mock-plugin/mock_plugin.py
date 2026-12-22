@@ -1,10 +1,10 @@
-# A Casement protocol plugin for tests (docs/plugin-protocol.md), in plain
+# An EveryScreen protocol plugin for tests (docs/plugin-protocol.md), in plain
 # Python. It "connects" to mock://<anything>: with ?expect=<word> in the
 # address it wants that password first (state auth_failed until it comes).
 # Then it draws colour bars into the shared surface, moves a white block
 # across them ten times a second, marks the pointer with a square, sends a
 # crosshair cursor, and echoes clipboard text back with "echo: " in front.
-# Every message from Casement is written to the file named by
+# Every message from EveryScreen is written to the file named by
 # MOCK_PLUGIN_LOG (when set), one JSON object per line.
 import ctypes
 import json

@@ -1,9 +1,9 @@
 {
-  "format": "casement-plugin",
+  "format": "everyscreen-plugin",
   "version": 1,
   "id": "mock",
   "name": "Mock plugin",
-  "description": "A test pattern for Casement's tests",
+  "description": "A test pattern for EveryScreen's tests",
   "program": "python",
   "args": ["-I", "-u", "mock_plugin.py"],
   "capabilities": ["password", "clipboard", "cursor"],
